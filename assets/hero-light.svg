@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Hussein Hamdan — Computational Design and Digital Systems">
+  <defs>
+    <pattern id="grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#141311" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="82%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#D93F35" stop-opacity="0.085"/>
+      <stop offset="55%" stop-color="#D93F35" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#F8F6F1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="1199" height="299" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Warm Linen Canvas -->
+    <rect width="1200" height="300" fill="#F8F6F1"/>
+    <rect width="1200" height="300" fill="url(#grid-light)"/>
+    <rect width="1200" height="300" fill="url(#glow-light)"/>
+
+    <!-- Swiss Redline Top Accent -->
+    <rect x="0" y="0" width="1200" height="3" fill="#D93F35"/>
+
+    <!-- Subtle Parametric Drafting Arcs (Centered on Hero Band, Clear of Footer Hairline) -->
+    <g fill="none" stroke="#141311" stroke-opacity="0.08" stroke-width="1">
+      <circle cx="1018" cy="118" r="76"/>
+      <circle cx="1018" cy="118" r="98" stroke-dasharray="4 6"/>
+      <line x1="896" y1="118" x2="1140" y2="118" stroke-opacity="0.05"/>
+      <line x1="1018" y1="20" x2="1018" y2="216" stroke-opacity="0.05"/>
+    </g>
+
+    <!-- Chiseled HH Vector Monogram (Aligned with Left Title Block, Generous Right Margin) -->
+    <g transform="translate(971, 64) scale(1.08)">
+      <polygon points="0,28.46 12,21.54 12,85.39 0,78.46" fill="#141311"/>
+      <polygon points="37.30,6.93 49.30,0 49.30,93.07 37.30,100 37.30,41.07 16.20,53.25 16.20,42.65 37.30,30.47" fill="#141311"/>
+      <polygon points="49.30,58.93 70.40,46.75 70.40,57.35 49.30,69.53" fill="#D93F35"/>
+      <polygon points="74.60,14.61 86.60,21.54 86.60,71.54 74.60,78.46" fill="#141311"/>
+    </g>
+
+    <!-- Left Typography Block -->
+    <rect x="56" y="54" width="24" height="2.5" fill="#D93F35"/>
+    <text x="92" y="60" fill="#6E675E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" letter-spacing="2.4">COMPUTATIONAL DESIGN &amp; DIGITAL SYSTEMS</text>
+
+    <text x="56" y="132" fill="#141311" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.8">Hussein Hamdan</text>
+
+    <text x="56" y="172" fill="#4A453E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="400">Computational Designer  ·  Dar · Sidara Company  ·  Cairo, Egypt</text>
+
+    <!-- Hairline Footer Spec Strip -->
+    <line x1="56" y1="226" x2="1144" y2="226" stroke="#141311" stroke-opacity="0.12" stroke-width="1"/>
+
+    <text x="56" y="259" fill="#6E675E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="500" letter-spacing="1.4">RHINO 3D  ·  GRASSHOPPER  ·  RHINO.INSIDE.REVIT  ·  PYREVIT  ·  PYTHON  ·  C#</text>
+
+    <text x="1144" y="259" text-anchor="end" fill="#C62F26" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.2">husseinhamdan.com</text>
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="10" fill="none" stroke="#141311" stroke-opacity="0.14" stroke-width="1"/>
+</svg>
